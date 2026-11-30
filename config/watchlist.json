@@ -503,6 +503,15 @@
    "added": "2026-11-17",
    "interest": 0,
    "watched": null
+  },
+  "tmdb:171802": {
+   "tmdb": 171802,
+   "title": "Blade Runner 2099",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+   "added": "2026-11-29",
+   "interest": 0,
+   "watched": null
   }
  }
 }
