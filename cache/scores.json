@@ -243,6 +243,18 @@
   "rt_path": "tv/girls",
   "v": 1
  },
+ "tt18224594": {
+  "checked": "2026-11-30T05:43:28+00:00",
+  "mc_guessed": false,
+  "mc_path": "tv/blade-runner-2099",
+  "metacritic": 65,
+  "metacritic_user": 3.6,
+  "rt_audience": null,
+  "rt_critics": 70,
+  "rt_guessed": false,
+  "rt_path": "tv/blade_runner_2099",
+  "v": 1
+ },
  "tt2085059": {
   "checked": "2026-11-26T19:49:03+00:00",
   "mc_guessed": false,
