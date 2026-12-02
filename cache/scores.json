@@ -24,8 +24,8 @@
   "v": 1
  },
  "tt0168366": {
-  "checked": "2026-11-01T22:30:38+00:00",
-  "rt_audience": 78,
+  "checked": "2026-12-02T08:13:55+00:00",
+  "rt_audience": null,
   "rt_critics": 78,
   "rt_guessed": false,
   "rt_path": "tv/pokemon_the_series",
@@ -268,13 +268,13 @@
   "v": 1
  },
  "tt21097264": {
-  "checked": "2026-11-02T01:07:52+00:00",
+  "checked": "2026-12-02T08:13:56+00:00",
   "mc_guessed": false,
   "mc_path": "tv/east-of-eden-2026",
   "metacritic": 80,
-  "metacritic_user": 7.5,
-  "rt_audience": 86,
-  "rt_critics": 88,
+  "metacritic_user": 7.2,
+  "rt_audience": null,
+  "rt_critics": 87,
   "rt_guessed": false,
   "rt_path": "tv/east_of_eden_2026",
   "v": 1
@@ -532,11 +532,11 @@
   "v": 1
  },
  "tt4406178": {
-  "checked": "2026-11-24T20:51:47+00:00",
+  "checked": "2026-12-02T08:14:01+00:00",
   "mc_guessed": false,
   "mc_path": "tv/the-gilded-age",
   "metacritic": 71,
-  "metacritic_user": 6.2,
+  "metacritic_user": 6.3,
   "rt_audience": null,
   "rt_critics": 91,
   "rt_guessed": false,
