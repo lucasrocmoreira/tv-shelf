@@ -512,6 +512,15 @@
    "added": "2026-11-29",
    "interest": 0,
    "watched": null
+  },
+  "tmdb:270596": {
+   "tmdb": 270596,
+   "title": "The Murder of JonBenét Ramsey",
+   "year": 2026,
+   "poster": "https://image.tmdb.org/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+   "added": "2026-12-18",
+   "interest": 0,
+   "watched": null
   }
  }
 }
